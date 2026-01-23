@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+NmbrAF5jXk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\g.zimmermann\\Documents\\Code\\PersonalProjects\\HomeDashboard\\Server\\HomeDashboard.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\g.zimmermann\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\g.zimmermann\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
